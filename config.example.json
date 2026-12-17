@@ -1,0 +1,151 @@
+{
+  "language": "auto",
+  "llm": {
+    "fast": {
+      "provider": "deepseek",
+      "model": "deepseek-chat",
+      "base_url": "https://api.deepseek.com/v1",
+      "api_key": "${DEEPSEEK_API_KEY}",
+      "temperature": 0.25,
+      "max_tokens": 520,
+      "timeout_seconds": 18,
+      "fallbacks": []
+    },
+    "deep": {
+      "provider": "deepseek",
+      "model": "deepseek-reasoner",
+      "base_url": "https://api.deepseek.com/v1",
+      "api_key": "${DEEPSEEK_API_KEY}",
+      "temperature": 0.3,
+      "max_tokens": 4096,
+      "timeout_seconds": 180,
+      "fallbacks": [
+        {
+          "provider": "deepseek",
+          "model": "deepseek-chat",
+          "base_url": "https://api.deepseek.com/v1",
+          "api_key": "${DEEPSEEK_API_KEY}"
+        }
+      ]
+    }
+  },
+  "hud": {
+    "enabled": true,
+    "trigger_mode": "click_only",
+    "roi_cooldown_seconds": 2,
+    "ai_cooldown_seconds": 2,
+    "card_ttl_seconds": 35,
+    "calendar_lookahead_minutes": 45,
+    "ignore_self_apps": ["ShadowHUD"]
+  },
+  "sensing": {
+    "poll_interval_seconds": 10,
+    "window_title_enabled": true,
+    "git_scan_interval_seconds": 300,
+    "browser_scan_interval_seconds": 300,
+    "screen_archive_interval_seconds": 60,
+    "dev_roots": ["~/Projects", "~/Developer", "~/Code"]
+  },
+  "screen_perception": {
+    "enabled": true,
+    "max_idle_seconds": 60,
+    "min_hamming": 5,
+    "keyframe_hamming": 14,
+    "keyframe_min_interval_seconds": 120,
+    "max_keyframes_per_day": 80,
+    "jpeg_max_width": 1440,
+    "jpeg_quality": 0.62,
+    "min_ocr_chars": 15,
+    "text_dedup_ratio": 0.85,
+    "keyframe_retention_days": 14
+  },
+  "browsers": {
+    "enabled": true,
+    "chrome_history": "~/Library/Application Support/Google/Chrome/Default/History",
+    "arc_history": "~/Library/Application Support/Arc/User Data/Default/History",
+    "safari_history": "~/Library/Safari/History.db",
+    "blocked_domains": [
+      "accounts.google.com",
+      "login.microsoftonline.com",
+      "1password.com",
+      "bitwarden.com",
+      "paypal.com",
+      "alipay.com"
+    ]
+  },
+  "rhythm": {
+    "deep_focus_min_seconds": 1200,
+    "fragmented_window_seconds": 1800,
+    "fragmented_switch_threshold": 20,
+    "rest_idle_threshold_seconds": 900,
+    "min_work_before_rest_seconds": 1500,
+    "reflection_cooldown_seconds": 3600,
+    "auto_reflect_on_rest": true,
+    "off_hours_start": 23,
+    "off_hours_end": 7
+  },
+  "privacy": {
+    "blocked_apps": [
+      "1Password",
+      "1Password 7",
+      "Keychain Access",
+      "Passwords",
+      "SecurityAgent",
+      "Bitwarden",
+      "KeePassXC",
+      "LastPass",
+      "Dashlane",
+      "Authy Desktop"
+    ],
+    "blocked_title_keywords": [
+      "Incognito",
+      "Private Browsing",
+      "InPrivate",
+      "无痕",
+      "密码",
+      "Password",
+      "One-Time Code",
+      "验证码",
+      "短信验证码",
+      "网银",
+      "Online Banking",
+      "支付宝付款",
+      "收银台",
+      "Private Vault",
+      "Secret Key"
+    ],
+    "blocked_paths": [
+      ".ssh",
+      ".gnupg",
+      ".aws",
+      ".kube",
+      "Private",
+      "Secrets"
+    ],
+    "blocked_shell_prefixes": [
+      "security ",
+      "op ",
+      "pass ",
+      "gpg ",
+      "ssh-add ",
+      "pbpaste"
+    ]
+  },
+  "obsidian": {
+    "enabled": false,
+    "vault_path": "",
+    "shadow_subdir": "Shadow",
+    "sync_interval_seconds": 300
+  },
+  "mac_calendar": {
+    "enabled": true,
+    "calendar_name": ""
+  },
+  "notifications": {
+    "macos_enabled": true,
+    "webhook_url": ""
+  },
+  "storage": {
+    "retention_days": 14
+  }
+}

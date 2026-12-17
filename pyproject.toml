@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "shadow-copilot"
+version = "0.1.0"
+description = "Native macOS Liquid Glass click-triggered AI copilot with local Apple Vision dual-OCR, scene-based intent deduction, multi-model routing (DeepSeek / OpenAI / Claude / Gemini / Ollama / Antigravity), Obsidian memory, and native Calendar."
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+authors = [{name = "Shadow Copilot Contributors"}]
+keywords = ["macos", "ai-copilot", "hud", "liquid-glass", "ocr", "deepseek", "openai", "ollama", "obsidian", "agent"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Environment :: MacOS X",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: MacOS :: MacOS X",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Desktop Environment",
+]
+dependencies = []
+
+[project.scripts]
+shadow-copilot = "shadow_copilot.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["shadow_copilot*"]
