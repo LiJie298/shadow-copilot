@@ -12,6 +12,10 @@
 
 [English README](README.md) · [技术架构文档](ARCHITECTURE.md) · [参与贡献](CONTRIBUTING.md)
 
+<br />
+
+<img src="assets/demo.gif" alt="Shadow Copilot 影子随行实机演示" width="800" />
+
 </div>
 
 ---

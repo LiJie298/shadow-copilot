@@ -12,6 +12,10 @@
 
 [简体中文说明](README.zh-CN.md) · [Architecture](ARCHITECTURE.md) · [Contributing](CONTRIBUTING.md)
 
+<br />
+
+<img src="assets/demo.gif" alt="Shadow Copilot Live Liquid Glass Demo" width="800" />
+
 </div>
 
 ---

@@ -28,7 +28,7 @@ class TestRepoPrivacyHygiene(unittest.TestCase):
         for path in sorted(REPO_ROOT.rglob("*")):
             if any(part in SKIP_DIRS for part in path.parts) or not path.is_file():
                 continue
-            if path.suffix in (".png", ".jpg", ".jpeg", ".ico", ".icns", ".db"):
+            if path.suffix in (".png", ".jpg", ".jpeg", ".gif", ".mp4", ".ico", ".icns", ".db"):
                 continue
             try:
                 content = path.read_text(encoding="utf-8", errors="ignore")
